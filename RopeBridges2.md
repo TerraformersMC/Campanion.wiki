@@ -27,4 +27,4 @@ Step two is to right-click on both sides of the bridge holding rope to build the
 Finally to make your bridge walkable, right-click on one of the posts while holding any type of wooden plank to fill in the gaps. Your bridge will need to be unobstructed for this to work. Any issues with your bridge construction will be printed in the chat for you to remedy.
 ![rb_3](https://i.gyazo.com/f78537bacdc73313fcd7d195185ef110.png)
 
-This page last updated 4-4-2020
+> This page last updated 4-4-2020
