@@ -1,6 +1,6 @@
-# Rope Bridges
-![rope_bridges](https://i.gyazo.com/58af86216f7005b7b724e82b27a3f226.png)
-> How does one get from here to there.
+# Rope Ladders
+![rope_ladders](https://i.gyazo.com/58af86216f7005b7b724e82b27a3f226.png)
+> How does one get all the way down there.
 
 # About
 Rope Ladders are something that the developers of Campanion believe Minecraft should have. Getting to the bottom of a ravine from the top, or collecting your vertical transport never seemed so easy. See **Usage**
