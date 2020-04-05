@@ -8,7 +8,7 @@ Rope Bridges are something that builders make in Vanilla all the time. They are 
 # Things you'll need.
 To create a rope bridge you will need a few things first.
 1. 2 Rope bridge posts to hold the bridge up. See **Crafting**
-2. A number of pieces of [rope](https://github.com/Wyn-Price/Campanion/wiki/#rope) proportional to the length of your bridge
+2. A number of pieces of [rope](https://github.com/Wyn-Price/Campanion/wiki/Materials/#rope) proportional to the length of your bridge
 3. A number of wooden planks proportional to the length of your bridge.
 
 # Crafting
@@ -20,7 +20,7 @@ Step one to building a Rope Bridge is to place a Rope Bridge Post on either end 
 ![rb_1](https://i.gyazo.com/a6a707f72b608772ed2c6ffcc6a44249.png)
 
 ### Step 2:
-Step two is to right-click on both sides of the bridge holding [rope](https://github.com/Wyn-Price/Campanion/wiki/_new#rope) to build the bridge schematic. You will need a decent amount of [rope](https://github.com/Wyn-Price/Campanion/wiki/#rope) to do this, so stock up your string!
+Step two is to right-click on both sides of the bridge holding [rope](https://github.com/Wyn-Price/Campanion/wiki/Materials/#rope) to build the bridge schematic. You will need a decent amount of [rope](https://github.com/Wyn-Price/Campanion/wiki/Materials/#rope) to do this, so stock up your string!
 ![rb_2](https://i.gyazo.com/b2bfcd3d5c3a0663e59872449cf4896a.png)
 
 ### Step 3:
