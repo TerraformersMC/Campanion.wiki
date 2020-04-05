@@ -26,19 +26,19 @@ Crafted with 5 tanned leather and 2 string.
 ![large_pouch](https://i.gyazo.com/994fb0449d48ad1e39de1ec47fda72cb.png)
 ## The Packs
 ### Day Pack
-Requires 1 leather pouch 2 [rope](https://github.com/Wyn-Price/Campanion/wiki/_new#rope) and 1 iron.
+Requires 1 leather pouch 2 [rope](https://github.com/Wyn-Price/Campanion/wiki/#rope) and 1 iron.
 
 ![day_pack](https://i.gyazo.com/c39979b9cf5786c5714becd02ee8ed4d.png)
 ### Camping Pack
-Requires 1 leather pouch, 1 tanned leather pouch, 1 iron, and 2 [rope](https://github.com/Wyn-Price/Campanion/wiki/_new#rope).
+Requires 1 leather pouch, 1 tanned leather pouch, 1 iron, and 2 [rope](https://github.com/Wyn-Price/Campanion/wiki/#rope).
 
 ![camping_pack](https://i.gyazo.com/f804761165211b8356a1c34170b91b84.png)
 ### Hiking Pack
-Requires 2 tanned leather pouches, 2 [rope](https://github.com/Wyn-Price/Campanion/wiki/_new#rope), and 3 iron.
+Requires 2 tanned leather pouches, 2 [rope](https://github.com/Wyn-Price/Campanion/wiki/#rope), and 3 iron.
 
 ![hiking_pack](https://i.gyazo.com/28b0a94c63cc929a519ec67a9f5d3ff3.png)
 ### Tent Bag
-Requires 3 tanned leather pouches, 2 iron, and 1 [rope](https://github.com/Wyn-Price/Campanion/wiki/_new#rope).
+Requires 3 tanned leather pouches, 2 iron, and 1 [rope](https://github.com/Wyn-Price/Campanion/wiki/#rope).
 
 ![tent_bag](https://i.gyazo.com/c4f34be05ca14951d6ba38f65846e834.png)
 
