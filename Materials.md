@@ -10,3 +10,8 @@ The rope is used in a lot of Campanion recipes; like for backpack straps or tent
 The wool tarp is a neatly woven together sheet of wool, used for making warm enclosures; like a tent, or sleeping bag.
 
 ![wool_tarp](https://i.gyazo.com/6eab0a6b2bc7970844cf386f1b203222.png)
+
+## Wooden Rod
+The wooden rod is a crafted long stick used to support a tent, or craft a spear.
+
+![wooden_rod](https://i.gyazo.com/57104d96f48812df6ce14fde07e7bc50.png)
