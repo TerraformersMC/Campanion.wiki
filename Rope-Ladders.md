@@ -6,7 +6,7 @@
 Rope Ladders are something that the developers of Campanion believe Minecraft should have. Getting to the bottom of a ravine from the top, or collecting your vertical transport never seemed so easy. See **Usage**
 
 # Crafting
-You will need 6 [rope](https://github.com/Wyn-Price/Campanion/wiki/_new#rope) and 3 sticks to craft a rope ladder. It's expensive but worth the materials.
+You will need 6 [rope](https://github.com/Wyn-Price/Campanion/wiki/#rope) and 3 sticks to craft a rope ladder. It's expensive but worth the materials.
 ![rope_ladder_crafting](https://i.gyazo.com/8c441ee6aafc3df527a9f13a25eefa23.png)
 
 # Usage
