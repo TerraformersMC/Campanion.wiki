@@ -34,3 +34,5 @@ To craft a spear you will need one [wooden rod](https://github.com/Wyn-Price/Cam
 ### Diamond Spear
 
 ![diamond_spear](https://i.gyazo.com/1e23312d5aa5b5d93cba6e6639e1fba8.png)
+
+> This page last updated 4-5-2020
