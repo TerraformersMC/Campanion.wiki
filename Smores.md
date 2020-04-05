@@ -21,6 +21,6 @@ To remove the marshmallow from your stick, just right-click anywhere other than 
 # Crafting your smore
 To craft the smore, just place 2 crackers a marshmallow (of your preferred toastiness) and some cocoa beans into the workbench or player inventory.
 
-![smore](https://i.gyazo.com/20177e4b8b90adcbafbac5d3c505fbea.png)
+![smore](https://i.gyazo.com/20177e4b8b90adcbafbac5d3c505fbea.png)![blackened_smore](https://i.gyazo.com/b2e500df5fa9de14736d01efac0cd402.png)
 
 > This page last updated 4-5-2020
