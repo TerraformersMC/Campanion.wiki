@@ -6,7 +6,7 @@
 A nomad's best friend is their sleeping bag. It keeps them warm in the winter and protected from the open air. Careful though, you wouldn't want to get your's wet. Those suckers are hard to get dried out, be sure to find a tree or something else to take shelter under.
 
 # Crafting
-To craft the Sleeping bag you will need 2 wool tarps. See page **Materials**.
+To craft the Sleeping bag you will need 2 [wool tarp](https://github.com/Wyn-Price/Campanion/wiki/_new#wool-tarp)s. See page **Materials**.
 
 ![crafting](https://i.gyazo.com/a06dfa6fb72c860c5679e0ae3d2e8d08.png)
 
