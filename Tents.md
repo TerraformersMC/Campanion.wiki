@@ -25,4 +25,8 @@ To rotate the tent you can just use let Left-Click button on your mouse, and onc
 
 To pick up your tent, just hold your empty tent bag and break one of the tent blocks, it'll zip right back up, like it's magic.
 
-> This page was last updated 4-5-2020
+# Coloring your tent
+You can color your tent by right clicking on the placed tent with the color of dye you would like for it to appear.
+
+
+> This page was last updated 4-7-2020
