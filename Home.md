@@ -9,7 +9,7 @@ Changelog: [our update history](https://github.com/TerraformersMC/Campanion/wiki
 # Features / Pages
 * [Rope Bridges](https://github.com/TerraformersMC/Campanion/wiki/Rope-Bridges)
 * [Rope Ladders](https://github.com/TerraformersMC/Campanion/wiki/Rope-Ladders)
-* [Grappling Hooks](https://github.com/TerraformersMC/Campanion/wiki/Grappling-Hooks)
+* [Grappling Hooks](https://github.com/TerraformersMC/Campanion/wiki/Grappling-Hook)
 * [Backpacks](https://github.com/TerraformersMC/Campanion/wiki/Backpacks)
 * [Tents](https://github.com/TerraformersMC/Campanion/wiki/Tents)
 * [Sleeping Bags](https://github.com/TerraformersMC/Campanion/wiki/Sleeping-Bags)
