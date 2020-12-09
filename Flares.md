@@ -14,4 +14,4 @@ Crafted with 1 paper and 1 coal
 # Usage
 Once the flare is crafted all you need to do is hold it in your hand and throw it towards where you want things to light up! Be aware that these flares don't stick to walls, so it only works on flat floor surfaces. Also they'll burn out in the water!
 
-> This page last updated 4-4-2020
+> This page last updated 12-9-2020
