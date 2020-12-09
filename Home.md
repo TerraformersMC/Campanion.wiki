@@ -20,3 +20,5 @@ Changelog: [our update history](https://github.com/TerraformersMC/Campanion/wiki
 * [Leather Tanning](https://github.com/TerraformersMC/Campanion/wiki/Leather-Tanning)
 * [Howling Wolves](https://github.com/TerraformersMC/Campanion/wiki/Howling-Wolves)
 * [Materials](https://github.com/TerraformersMC/Campanion/wiki/Materials)
+* [Colored Campfires](https://github.com/TerraformersMC/Campanion/wiki/Colored-Campfires)
+* [Flares](https://github.com/TerraformersMC/Campanion/wiki/Flares)
