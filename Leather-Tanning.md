@@ -13,7 +13,9 @@ To tan leather, you need to craft a Leather Tanner, using 6 sticks
 # Usage
 Once you've crafted and placed the leather tanner in your world, you can right-click on it while holding your leather. This will set it out to tan in the sun. After a while, check back on your tanners and you will find that it has been strengthened and is ready for crafting your camping equipment!
 
-![tanning_racks](https://i.gyazo.com/80b0902c050480a4314c584ba2b725ea.png)
-An unfinished and tanned leather hide on their racks.
+# Optimizing your tanning time.
+If you're tired of waiting on your leather to tan for hours we've added a way to speed it up! Placing your hides near a campfire will now increase the speed by up to 100% depending on where it is placed. You will want your tanning racks to be placed within a block of your campfire and with one of the faces of the leather towards the fire. There you go, it's like a spray tan for cow hides!
 
-> This page last updated 4-4-2020
+![tanning_racks](https://i.gyazo.com/9f724b2bc7224487f70e49752366d81e.png)
+
+> This page last updated 12-9-2020
