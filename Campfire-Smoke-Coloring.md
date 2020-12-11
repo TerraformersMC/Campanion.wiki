@@ -1,5 +1,5 @@
-# Colored Campfires
-![colored campfires](https://i.gyazo.com/70fdd3e0b17d63efe701adcf25e72211.png)
+# Campfire Smoke Coloring
+![campfire smoke coloring](https://i.gyazo.com/70fdd3e0b17d63efe701adcf25e72211.png)
 > I see the signal!
 
 # About
