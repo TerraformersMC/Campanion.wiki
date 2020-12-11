@@ -18,5 +18,5 @@ Our main features include Tents, Backpacks, and Rope Bridges, but we didn't stop
 * [Leather Tanning](https://github.com/TerraformersMC/Campanion/wiki/Leather-Tanning)
 * [Howling Wolves](https://github.com/TerraformersMC/Campanion/wiki/Howling-Wolves)
 * [Materials](https://github.com/TerraformersMC/Campanion/wiki/Materials)
-* [Colored Campfires](https://github.com/TerraformersMC/Campanion/wiki/Colored-Campfires)
+* [Campfire Smoke Coloring](https://github.com/TerraformersMC/Campanion/wiki/Campfire-Smoke-Coloring)
 * [Flares](https://github.com/TerraformersMC/Campanion/wiki/Flares)
