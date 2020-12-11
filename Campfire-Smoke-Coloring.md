@@ -10,4 +10,4 @@ To color the smoke of your signal fire. all you need is a campfire and some dye 
 
 ![usage](https://i.gyazo.com/cee469df738b3c16f16a3679c59eed55.png)
 
-> This page was last updated 12-9-2020
+> This page was last updated 12-10-2020
