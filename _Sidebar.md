@@ -1,5 +1,5 @@
 [Backpacks](https://github.com/TerraformersMC/Campanion/wiki/Backpacks) <br>
-[Colored Campfires](https://github.com/TerraformersMC/Campanion/wiki/Colored-Campfires) <br>
+[Campfire Smoke Coloring](https://github.com/TerraformersMC/Campanion/wiki/Campfire-Smoke-Coloring) <br>
 [Flares](https://github.com/TerraformersMC/Campanion/wiki/Flares) <br>
 [Grappling Hooks](https://github.com/TerraformersMC/Campanion/wiki/Grappling-Hook) <br>
 [Howling Wolves](https://github.com/TerraformersMC/Campanion/wiki/Howling-Wolves) <br>
